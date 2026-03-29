@@ -1,16 +1,5 @@
 <template>
   <header>
-    <div class="header-background">
-      <img src="@/assets/header/BG.png" alt="background header" />
-      <div class="header-title">
-        <div class="main-title">
-          <h2>We design your room aesthetic</h2>
-        </div>
-        <div class="main-subtitle">
-          <h3>Lectus quam id leo in vitae turpis nisi porta lorem mollis.</h3>
-        </div>
-      </div>
-    </div>
     <div class="container">
       <div class="header">
         <div class="header-logo">
@@ -37,12 +26,23 @@
                 <a href="#">blog</a>
               </li>
             </ul>
-            <button class="btn-get-started">GET STARTED</button>
+            <a href="#" class="get-started-link link">GET STARTED</a>
           </nav>
         </div>
       </div>
     </div>
   </header>
+  <div class="header-background">
+    <img src="@/assets/header/BG.png" alt="background header" />
+    <div class="header-title">
+      <div class="main-title">
+        <h3>We design your room aesthetic</h3>
+      </div>
+      <div class="main-subtitle">
+        <h4>Lectus quam id leo in vitae turpis nisi porta lorem mollis.</h4>
+      </div>
+    </div>
+  </div>
 </template>
 
 <script lang="ts">
@@ -53,43 +53,28 @@ export default {
 
 <style lang="scss" scoped>
 .header-background {
-  position: absolute;
-  inset: 0;
-  z-index: -1;
 
   img {
+    position: absolute;
+    top: 0;
+    z-index: -1;
     width: 100%;
-    height: 70%;
+    height: 700px;
     object-fit: cover;
+    object-position: center 80%;
     display: block;
   }
 
   .header-title {
     position: absolute;
-    top: 195px;
-    right: 300px;
+    top: 250px;
+    right: 450px;
     color: #fff;
-
-    h2,
-    h3 {
-      font-weight: 400;
-    }
-
-    h2 {
-      font-size: 35px;
-      margin: 5px 0;
-    }
-
-    h3 {
-      font-size: 16px;
-      margin: 10px 0;
-    }
   }
 }
 
 header {
   position: relative;
-  min-height: 100vh;
   margin: 0;
   padding: 0;
 }
@@ -101,13 +86,16 @@ header {
   padding-top: 32px;
 
   .header-logo {
-    font-family: 'Inter', sans-serif;
     letter-spacing: 0.43em;
 
     a {
       text-decoration: none;
       color: #fff;
-      font-size: 10px;
+      font-size: 9px;
+
+      h1 {
+        font-weight: 400;
+      }
     }
   }
 
@@ -127,30 +115,15 @@ header {
             font-size: 15px;
             text-decoration: none;
             color: #fff;
+            transition: all 0.2s ease-in-out;
+
+            &:hover {
+              color: #a5a5a5;
+            }
           }
         }
       }
-
-      .btn-get-started {
-        cursor: pointer;
-        background-color: transparent;
-        border: 1px solid #8e8e8e;
-        border-radius: 15px;
-        padding: 7px 20px 7px 20px;
-        font-weight: 600;
-        font-size: 12px;
-        color: #dedede;
-        letter-spacing: 0.43em;
-      }
     }
   }
-}
-
-.container {
-  position: relative;
-  z-index: 1;
-  max-width: 1140px;
-  margin: 0 auto;
-  padding: 0;
 }
 </style>

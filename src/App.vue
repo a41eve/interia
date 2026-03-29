@@ -10,11 +10,4 @@ export default defineComponent({
 });
 </script>
 
-<style lang="scss" scoped>
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Inter', sans-serif;
-}
-</style>
+<style lang="scss" scoped></style>
